@@ -74,4 +74,5 @@ public class PlayerMovement : NetworkBehaviour
     {
         if (animator != null) animator.SetFloat("Speed", AnimatorSpeed);
     }
+            
 }
